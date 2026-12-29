@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.zip
+*.db
+# notas e scans de clientes nunca entram aqui
+*.pdf
+*.xlsx
+/Notas/

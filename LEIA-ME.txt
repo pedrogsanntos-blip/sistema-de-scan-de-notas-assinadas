@@ -1,0 +1,74 @@
+﻿NOTAS ASSINADAS
+
+INSTALAR (uma vez)
+1. Extraia o arquivo .zip inteiro para uma pasta.
+2. Abra INSTALAR.bat. Precisa de internet e leva alguns minutos.
+   Se o Windows pedir permissão para instalar o Tesseract, aceite.
+3. Configure a Brother para escanear em C:\Notas\Entrada:
+   - TONS DE CINZA (ou cor). É o ajuste mais importante: em preto e
+     branco puro as letras saem falhadas e caneta clara pode sumir;
+   - 300 dpi. Mais que isso não melhora a leitura, só pesa o arquivo;
+   - formato PDF, um PDF para a pilha inteira.
+   Dá para usar o programa da Brother no PC (escanear para arquivo) ou a
+   função da impressora de digitalizar para a rede.
+
+TODO SÁBADO
+1. Às 12h aparece o lembrete. Se ninguém escanear, ele volta às 13h.
+2. Coloque as notas no alimentador e escaneie.
+3. Compare o resumo com a quantidade de folhas da pilha.
+4. Clique em "Conferir" e resolva as notas em dúvida.
+
+CLIENTE NOVO
+A primeira nota de cada cliente vai para "Conferir". Compare o nome e o
+CNPJ/CPF com a imagem: esse nome vai valer para todas as notas dele. As
+outras notas do mesmo cliente são liberadas sozinhas.
+
+CLIENTE PARECIDO
+O programa compara nome, CNPJ/CPF, telefone, e-mail e endereço com os
+clientes já conferidos. Com provas suficientes, usa o cadastro sozinho.
+Na dúvida, mostra um quadro azul: clique em "É este cliente" se for.
+Se o CNPJ/CPF for outro, ele pergunta antes de juntar na mesma pasta.
+
+NOTA SEM CPF/CNPJ
+Se só faltar o CPF/CNPJ, a nota é guardada pelo nome, sem conferência.
+Só para na conferência se o cliente for novo, se houver dois clientes com
+o mesmo nome ou se o número lido for diferente do cadastrado.
+
+MÊS DE REFERÊNCIA
+Escolha o mês no alto da janela: os números e a planilha mudam para ele.
+O mês é sempre o da data da venda.
+
+MESCLAR NOTAS EM UM PDF
+1. Clique em "Mesclar notas" e digite o nome do cliente, o CNPJ/CPF ou o
+   número da nota. Escolha o mês, ou "Todos os meses".
+2. Clique nas notas para marcar ou desmarcar.
+3. Clique em "Mesclar em um PDF". O arquivo vai para C:\Notas\Mescladas.
+As notas separadas continuam nas pastas dos clientes.
+
+ZOOM NA CONFERÊNCIA
+Botões + e -, ou Ctrl e a roda do mouse. Arraste a folha para mover.
+"Ver assinatura" vai direto para o fim da folha.
+
+RECOMEÇAR DO ZERO
+Clique em "Sair" no programa, feche as planilhas e abra RECOMECAR.bat.
+Nada é apagado: o que existia vai para C:\Notas-antiga-(data) e os scans
+são lidos de novo.
+
+ONDE FICA CADA COISA (C:\Notas)
+  Entrada       onde o scan chega. O programa esvazia sozinho.
+  2026-12       notas do mês da venda, uma pasta por cliente, e a planilha.
+  Conferir      cópias das notas que esperam uma decisão.
+  Originais     todos os scans, sem alteração. Não apague.
+  registro.db   controle do programa. Não apague.
+
+BOM SABER
+- Fechar a janela só minimiza. Para fechar mesmo, use "Sair".
+- Não renomeie nem mova as notas à mão, e não edite a planilha: ela é
+  refeita a cada scan. Para anotar algo, use uma cópia.
+- O ideal é o cliente assinar na linha acima do próprio nome. Assinatura na
+  linha do "Obrigado e volte sempre" também é aceita.
+- Uma rubrica muito pequena vai para conferência, de propósito.
+- O programa vê se há escrita na linha. Não verifica de quem é.
+- A aba "Verificar" mostra números que não foram escaneados. Podem ser
+  vendas canceladas ou à vista. Números depois do último do mês não aparecem.
+- Copie C:\Notas de vez em quando para um HD externo ou para a nuvem.

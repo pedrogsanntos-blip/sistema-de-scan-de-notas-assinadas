@@ -1,0 +1,5 @@
+# mantem os fins de linha que o Windows precisa
+*.bat -text
+*.ps1 -text
+LEIA-ME.txt -text
+*.traineddata binary
